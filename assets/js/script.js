@@ -157,3 +157,45 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+// =========================
+// Contact Form (EmailJS)
+// =========================
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+
+  contactForm.addEventListener("submit", function (e) {
+
+    e.preventDefault();
+
+    emailjs.sendForm(
+      "service_glr7zly",
+      "template_ixrfb1x",
+      contactForm,
+      {
+        publicKey: "M0UznsuamAWKoSHGd"
+      }
+    )
+    .then(function () {
+
+      alert("✅ Message sent successfully!");
+
+      contactForm.reset();
+
+    })
+    .catch(function (error) {
+
+      console.log(error);
+
+      alert(
+        "Status: " + error.status +
+        "\nText: " + error.text
+      );
+
+    });
+
+  });
+
+}

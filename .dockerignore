@@ -1,0 +1,7 @@
+.git
+.gitignore
+README.md
+LICENSE
+website-demo-image
+Dockerfile
+docker-compose.yml
