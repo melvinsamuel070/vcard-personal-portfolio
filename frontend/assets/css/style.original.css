@@ -2040,3 +2040,261 @@ textarea.form-input::-webkit-resizer { display: none; }
     color:var(--light-gray);
     line-height:1.8;
 }
+
+/* =========================================================
+   FINAL OVERFLOW FIX
+   Prevent animated backgrounds from creating horizontal scroll
+   ========================================================= */
+
+.main-content {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.main-content::before {
+  pointer-events: none;
+}
+
+/* =========================================================
+   FINAL OVERFLOW + RESPONSIVE LAYOUT FIX
+   ========================================================= */
+
+/* Prevent page-level horizontal overflow */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Main must never become wider than viewport */
+main {
+  width: 100%;
+  max-width: 1400px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+/* Grid children are allowed to shrink */
+main > * {
+  min-width: 0;
+}
+
+/* Main content must shrink inside grid */
+.main-content {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* Articles must never create page width */
+.main-content > article {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* All article sections stay inside article */
+.main-content > article > section {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Testimonials are allowed to scroll internally */
+.about .testimonials-list {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Prevent testimonial cards from affecting document width */
+.about .testimonials-item {
+  flex: 0 0 306px;
+  min-width: 306px;
+  max-width: 306px;
+}
+
+/* Clients scroll internally */
+.about .clients-list {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Images/media cannot force layout wider */
+img,
+iframe,
+video {
+  max-width: 100%;
+}
+
+/* =========================================================
+   DESKTOP GRID
+   ========================================================= */
+
+@media (min-width: 1024px) {
+
+  main {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+  }
+
+  .sidebar {
+    width: 300px;
+    min-width: 0;
+  }
+
+  .main-content {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   TABLET + MOBILE
+   ========================================================= */
+
+@media (max-width: 1023px) {
+
+  main {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sidebar {
+    margin-bottom: 20px;
+  }
+}
+
+/* =========================================================
+   FINAL OVERFLOW + RESPONSIVE LAYOUT FIX
+   ========================================================= */
+
+/* Prevent the document itself from becoming wider than viewport */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Main must stay inside viewport */
+main {
+  width: 100%;
+  max-width: 1400px;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid children must be allowed to shrink */
+main,
+.main-content,
+.sidebar {
+  min-width: 0;
+}
+
+/* Main content must never create page-level horizontal overflow */
+.main-content {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+/* Articles stay inside main-content */
+.main-content > article {
+  width: 100%;
+  max-width: 1200px;
+  min-width: 0;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* Prevent normal sections from expanding the page */
+.main-content > article > section {
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Horizontal scrolling should happen ONLY inside these lists */
+.testimonials-list,
+.clients-list {
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Testimonial cards must stay inside their scrolling container */
+.testimonials-item {
+  flex: 0 0 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Desktop layout */
+@media (min-width: 1024px) {
+  main {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+  }
+
+  .sidebar {
+    width: 300px;
+    max-width: 300px;
+    min-width: 0;
+  }
+
+  .main-content {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+/* Tablet + mobile */
+@media (max-width: 1023px) {
+  main {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+    box-sizing: border-box;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+

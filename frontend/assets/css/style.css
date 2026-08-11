@@ -2046,105 +2046,128 @@ textarea.form-input::-webkit-resizer { display: none; }
    BOOKS
    ====================================================== */
 
+/* ======================================================
+BOOKS
+====================================================== */
+
 .books-section {
-  margin-top: 30px;
+    margin-top: 30px;
+    width: 100%;
 }
 
 .books-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    align-items: start;
 }
 
-.book-card {
-  background: hsl(240, 2%, 13%);
-  border: 1px solid hsl(0, 0%, 20%);
-  border-radius: 16px;
-  overflow: hidden;
-  transition: 0.25s ease;
+.books .book-card {
+    display: block !important;
+    width: 100%;
+    min-width: 0;
+    background: hsl(240, 2%, 13%);
+    border: 1px solid hsl(0, 0%, 20%);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.25s ease;
 }
 
-.book-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 25px hsla(0, 0%, 0%, 0.25);
+.books .book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px hsla(0, 0%, 0%, 0.25);
 }
 
-.book-card > img {
-  width: 100%;
-  height: 280px;
-  object-fit: cover;
-  display: block;
+.books .book-cover {
+    display: block;
+    width: 100%;
+    height: 320px;
+    margin: 0;
+    overflow: hidden;
+    background: hsl(240, 2%, 10%);
 }
 
-.book-content {
-  padding: 20px;
+.books .book-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
 }
 
-.book-title {
-  margin-bottom: 8px;
-  font-size: 18px;
+.books .book-content {
+    padding: 20px;
 }
 
-.book-author {
-  margin-bottom: 8px;
-  color: hsl(45, 100%, 72%);
+.books .book-title {
+    margin: 0 0 8px;
+    font-size: 18px;
 }
 
-.book-category {
-  margin-bottom: 12px;
-  font-size: 13px;
-  opacity: 0.8;
+.books .book-author {
+    margin: 0 0 8px;
+    color: hsl(45, 100%, 72%);
 }
 
-.book-description {
-  margin-bottom: 15px;
-  line-height: 1.6;
+.books .book-category {
+    margin: 0 0 12px;
+    font-size: 13px;
+    opacity: 0.8;
 }
 
-.book-status {
-  display: inline-block;
-  margin-bottom: 15px;
-  padding: 5px 10px;
-  border-radius: 6px;
-  background: hsla(45, 100%, 72%, 0.1);
-  font-size: 12px;
+.books .book-description {
+    margin: 0 0 15px;
+    line-height: 1.6;
 }
 
-.book-actions {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
+.books .book-status {
+    display: inline-block;
+    margin: 0 0 15px;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: hsla(45, 100%, 72%, 0.1);
+    font-size: 12px;
 }
 
-.book-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 14px;
-  border-radius: 8px;
-  text-decoration: none;
-  background: hsl(45, 100%, 72%);
-  color: hsl(240, 2%, 13%);
-  font-weight: 600;
-  font-size: 13px;
+.books .book-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
-.book-btn:hover {
-  opacity: 0.85;
+.books .book-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    background: hsl(45, 100%, 72%);
+    color: hsl(240, 2%, 13%);
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.books .book-btn:hover {
+    opacity: 0.85;
 }
 
 @media (max-width: 1024px) {
-  .books-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+    .books-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 580px) {
-  .books-grid {
-    grid-template-columns: 1fr;
-  }
-}
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
 
+    .books .book-cover {
+        height: 300px;
+    }
+}
 
 /* ======================================================
    PORTFOLIO SECTION BACKGROUND ANIMATIONS
@@ -2741,3 +2764,40 @@ textarea.form-input::-webkit-resizer { display: none; }
   border-radius: 10px;
   padding: 8px;
 }
+
+
+/* ======================================================
+   BOOK CARDS — TEXT VISIBILITY FIX
+   ====================================================== */
+
+.books .book-card,
+.books .book-card .book-content {
+    color: hsl(0, 0%, 95%);
+}
+
+.books .book-card .book-title {
+    color: hsl(0, 0%, 95%) !important;
+}
+
+.books .book-card .book-author {
+    color: hsl(45, 100%, 72%) !important;
+}
+
+.books .book-card .book-category {
+    color: hsl(0, 0%, 80%) !important;
+    opacity: 1;
+}
+
+.books .book-card .book-description {
+    color: hsl(0, 0%, 85%) !important;
+}
+
+.books .book-card .book-status {
+    color: hsl(0, 0%, 95%) !important;
+    background: hsla(45, 100%, 72%, 0.15);
+}
+
+.books .book-card .book-btn {
+    color: hsl(240, 2%, 13%) !important;
+}
+

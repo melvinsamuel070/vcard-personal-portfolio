@@ -34,7 +34,7 @@ async function loadBooks() {
                 ? `${BOOKS_API}${book.pdf.startsWith("/") ? book.pdf : `/uploads/books/files/${book.pdf}`}`
                 : "";
 
-            const card = document.createElement("article");
+            const card = document.createElement("div");
             card.className = "book-card";
 
             card.innerHTML = `

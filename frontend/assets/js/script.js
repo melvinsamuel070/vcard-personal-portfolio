@@ -129,25 +129,35 @@ const pages = document.querySelectorAll("[data-page]");
 
 navigationLinks.forEach(link => {
     link.addEventListener("click", function () {
-        const selectedPage = this.textContent.trim().toLowerCase();
+
+        const selectedPage = this.dataset.page;
+
+        // Close testimonial modal when navigating
+        if (modalContainer) {
+            modalContainer.classList.remove("active");
+        }
+
+        if (overlay) {
+            overlay.classList.remove("active");
+        }
 
         // Show selected page and hide the others
         pages.forEach(page => {
-            if (page.dataset.page === selectedPage) {
-                page.classList.add("active");
-            } else {
-                page.classList.remove("active");
-            }
+            page.classList.toggle(
+                "active",
+                page.dataset.page === selectedPage
+            );
         });
 
         // Update active navigation button
         navigationLinks.forEach(navLink => {
-            if (navLink === this) {
-                navLink.classList.add("active");
-            } else {
-                navLink.classList.remove("active");
-            }
+            navLink.classList.remove("active");
         });
+
+        this.classList.add("active");
+
+        // Keep URL synchronized with the active page
+        history.replaceState(null, "", `#${selectedPage}`);
 
         // Scroll to top
         window.scrollTo({
@@ -156,7 +166,6 @@ navigationLinks.forEach(link => {
         });
     });
 });
-
 // =============================
 // Contact Form (EmailJS)
 // =============================

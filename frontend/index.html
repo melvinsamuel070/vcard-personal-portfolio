@@ -164,19 +164,19 @@
         <ul class="navbar-list">
 
           <li class="navbar-item">
-            <button class="navbar-link active" data-nav-link>About</button>
+            <button class="navbar-link active" data-nav-link data-page="about">About</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button class="navbar-link" data-nav-link data-page="resume">Resume</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button class="navbar-link" data-nav-link data-page="portfolio">Portfolio</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Books</button>
+            <button class="navbar-link" data-nav-link data-page="books">Books</button>
           </li>
 
         </ul>
@@ -451,25 +451,7 @@
         </div>
 
 
-        <section class="resume-display-section">
-
-  <div class="resume-animated-border">
-
-    <div class="resume-display">
-
-      <iframe
-        src="./assets/resume/Ugwu_Samuel_Ebube_Resume.pdf"
-        title="Ugwu Samuel Ebube Resume">
-      </iframe>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="timeline">
+        <section class="timeline">
 
           <div class="title-wrapper">
             <div class="icon-box">
@@ -827,9 +809,9 @@
 
         </section>
 
-      </article>
+            </article>
 
-    
+
       <!-- #BOOKS -->
       <article class="books" data-page="books">
 
@@ -839,29 +821,47 @@
 
         <section class="books-section">
 
-          <div id="books-list" class="books-grid">
-            <p>Loading books...</p>
+          <div class="books-intro">
+            <h3 class="h3">DevOps & Cloud Books</h3>
+
+            <p>
+              Explore books, guides, documentation and learning resources
+              covering DevOps, Cloud Engineering, AWS, Terraform,
+              Kubernetes, CI/CD and Infrastructure as Code.
+            </p>
           </div>
 
-        </section>
+          <div class="books-grid" id="books-list">
+
+        <!-- Books are loaded dynamically from the backend -->
+
+      </div>
+
+    </section>
 
       </article>
 
-</div>
+
+    </div>
 
   </main>
 
+
   <!-- custom js link -->
-  <script src="./assets/js/config.js"></script>
   <script src="./assets/js/script.js"></script>
+
+  <!-- API configuration -->
+  <script src="./assets/js/config.js"></script>
+
+  <!-- Projects -->
+  <script src="./assets/js/projects.js"></script>
+
+  <!-- Books -->
+  <script src="./assets/js/books.js"></script>
 
   <!-- ionicon link -->
   <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
   <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
-  <script src="assets/js/projects.js"></script>
-
-  <script src="assets/js/books.js"></script>
 
 </body>
 

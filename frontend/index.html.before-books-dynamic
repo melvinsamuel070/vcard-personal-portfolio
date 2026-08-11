@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!-- favicon -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!-- custom css link -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- google font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- #MAIN -->
+  <main>
+
+    <!-- #SIDEBAR -->
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img id="profile-image" src="./assets/images/profile.jpeg" alt="Profile" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 id="profile-name" class="name" title="UGWU SAMUEL EBUBE">
+            UGWU SAMUEL EBUBE
+          </h1>
+          <p id="profile-title" class="title">
+            DevOps & Cloud Engineer
+          </p>
+        </div>
+
+        <div class="action-buttons">
+          <a id="resume-download" href="./assets/resume/Ugwu_Samuel_Ebube_Resume.pdf" class="download-btn" download>
+            Download Resume
+          </a>
+          <a id="profile-email" href="mailto:melvinsamuel070@gmail.com" class="contact-link">
+            melvinsamuel070@gmail.com
+          </a>
+          <a href="#contact" class="contact-link">
+            Hire Me
+          </a>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:melvinsamuel070@gmail.com" class="contact-link">melvinsamuel070@gmail.com</a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+              <a id="profile-phone" href="tel:+2347036554955" class="contact-link">
+                +234-703-655-4955
+              </a>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+              <time datetime="1992-09-06">Sept 6, 1992</time>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address id="profile-location">
+                Lagos, Nigeria
+              </address>
+            </div>
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a id="profile-github" href="https://github.com/melvinsamuel070" class="social-link" target="_blank">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a id="profile-linkedin" href="https://www.linkedin.com/in/samuel-devops/" class="social-link" target="_blank">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="mailto:melvinsamuel070@gmail.com" class="social-link">
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+    <!-- #MAIN-CONTENT -->
+    <div class="main-content">
+
+      <!-- Hero / Portfolio Introduction -->
+      <section class="hero-section">
+        <h1 id="hero-title">DEVOPS & CLOUD ENGINEER</h1>
+        <p id="hero-subtitle">
+          Building scalable cloud infrastructure and automation.
+        </p>
+      </section>
+
+
+      <!-- #NAVBAR -->
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link data-page="about">About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-page="resume">Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-page="portfolio">Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link data-page="books">Books</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!-- #ABOUT -->
+      <article class="about active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section id="profile-bio" class="about-text">
+          <p id="profile-bio-primary">
+            I'm a DevOps & Cloud Engineer with experience designing,
+            automating, and managing secure, scalable cloud infrastructure.
+            I specialize in AWS, Terraform, Docker, Kubernetes, CI/CD pipelines,
+            Linux, and Infrastructure as Code.
+          </p>
+
+          <p id="profile-bio-secondary">
+            I enjoy solving complex infrastructure challenges through automation
+            and modern DevOps practices. My focus is on building reliable
+            deployment pipelines, containerized applications, monitoring solutions,
+            and secure cloud environments that help teams deliver software faster
+            and more efficiently.
+          </p>
+        </section>
+
+
+        <!-- service -->
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Cloud Infrastructure</h4>
+                <p class="service-item-text">
+                  Design and provision secure, scalable AWS cloud infrastructure using Terraform and Infrastructure as Code.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">CI/CD Automation</h4>
+                <p class="service-item-text">
+                  Build automated CI/CD pipelines using GitHub Actions and Jenkins for faster and reliable software delivery.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Containerization & Kubernetes</h4>
+                <p class="service-item-text">
+                  Deploy and manage containerized applications using Docker, Kubernetes, and Helm for production environments.
+                </p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Monitoring & Observability</h4>
+                <p class="service-item-text">
+                  Implement monitoring, logging, and alerting solutions with Prometheus, Grafana, Loki, and Alertmanager.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!-- testimonials -->
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Testimonials</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Samuel was hired to optimize our deployment workflows and AWS architecture. We were very pleased with the speed, efficiency, and robustness of the solution delivered.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Outstanding DevOps expertise! He restructured our cloud environments using Terraform and automated our CI/CD pipelines flawlessly.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Highly professional engineer with strong hands-on knowledge in Docker, Kubernetes, and AWS infrastructure management.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Samuel implemented monitoring and alerting with Prometheus and Grafana that drastically reduced our system downtime.
+                  </p>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!-- testimonials modal -->
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+              <time datetime="2021-06-14">14 June, 2021</time>
+
+              <div data-modal-text>
+                <p>
+                  Samuel was hired to optimize our deployment workflows and AWS architecture. We were very pleased with the speed, efficiency, and robustness of the solution delivered.
+                </p>
+              </div>
+            </div>
+
+          </section>
+
+        </div>
+
+
+        <!-- clients -->
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Clients</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-1-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-2-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-3-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-4-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-5-color.png" alt="client logo">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="#">
+                <img src="./assets/images/logo-6-color.png" alt="client logo">
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!-- #RESUME -->
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <div class="resume-actions">
+          <a id="resume-view" href="#" class="download-btn" target="_blank" rel="noopener noreferrer">
+            View Resume
+          </a>
+
+          <a id="resume-download-page" href="#" class="download-btn" download>
+            Download Resume
+          </a>
+        </div>
+
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Cyclobold School of Software Engineering</h4>
+              <span>2022 — 2025</span>
+              <p class="timeline-text">
+                Trained in DevOps Engineering and Cloud Computing with hands-on experience
+                in AWS, Docker, Kubernetes, Terraform, Git, GitHub Actions, Jenkins,
+                Linux, CI/CD, Prometheus, Grafana, and Infrastructure as Code.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Lagos State Polytechnic</h4>
+              <span>Higher National Diploma (HND)</span>
+              <p class="timeline-text">
+                Studied Mass Communication while developing strong analytical,
+                communication, documentation, and problem-solving skills that now support
+                my work as a DevOps Engineer.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">DevOps & Cloud Engineer</h4>
+              <span>2021 — Present</span>
+              <p class="timeline-text">
+                Design, automate, and manage cloud infrastructure on AWS using Terraform,
+                Docker, Kubernetes, GitHub Actions, Jenkins, and Linux. Build CI/CD
+                pipelines, deploy production applications, and implement monitoring using
+                Prometheus and Grafana.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Cloud Infrastructure Projects</h4>
+              <span>2022 — Present</span>
+              <p class="timeline-text">
+                Built secure AWS infrastructure including VPCs, EC2, IAM, Route 53,
+                Application Load Balancers, Auto Scaling, ECR, ECS, EKS, and networking
+                using Infrastructure as Code with Terraform.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">DevOps Automation & Monitoring</h4>
+              <span>2022 — Present</span>
+              <p class="timeline-text">
+                Automated application deployments using GitHub Actions and Jenkins,
+                containerized applications with Docker, orchestrated workloads using
+                Kubernetes, and implemented monitoring and alerting with Prometheus,
+                Grafana, and Alertmanager.
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul id="skills-list" class="skills-list content-card">
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">AWS Cloud</h5>
+                <data value="95">95%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Terraform (Infrastructure as Code)</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Docker & Docker Compose</h5>
+                <data value="95">95%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Kubernetes (EKS)</h5>
+                <data value="85">85%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">GitHub Actions & Jenkins</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Linux Administration</h5>
+                <data value="90">90%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Prometheus & Grafana</h5>
+                <data value="85">85%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </li>
+
+            <li class="skills-item">
+              <div class="title-wrapper">
+                <h5 class="h5">Bash & Python</h5>
+                <data value="80">80%</data>
+              </div>
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!-- #PORTFOLIO -->
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>AWS</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Terraform</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Kubernetes</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>CI/CD</button>
+            </li>
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+              <div class="select-value" data-select-value>Select category</div>
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+            </button>
+
+            <ul class="select-list">
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item>AWS</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item>Terraform</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item>Kubernetes</button>
+              </li>
+              <li class="select-item">
+                <button data-select-item>CI/CD</button>
+              </li>
+            </ul>
+
+          </div>
+
+
+          <section class="tech-stack">
+
+            <h3 class="h3 tech-title">Technology Stack</h3>
+
+            <div class="tech-grid">
+
+              <div class="tech-card">
+                <h4>☁️ Cloud</h4>
+                <p>AWS (EC2, VPC, IAM, S3, Route 53, SSM, Secrets Manager)</p>
+              </div>
+
+              <div class="tech-card">
+                <h4>🐳 Containers</h4>
+                <p>Docker, Docker Compose, Kubernetes (EKS)</p>
+              </div>
+
+              <div class="tech-card">
+                <h4>⚙️ Infrastructure as Code</h4>
+                <p>Terraform, CloudFormation</p>
+              </div>
+
+              <div class="tech-card">
+                <h4>🚀 CI/CD</h4>
+                <p>GitHub Actions, Jenkins</p>
+              </div>
+
+              <div class="tech-card">
+                <h4>📊 Monitoring</h4>
+                <p>Prometheus, Grafana, CloudWatch</p>
+              </div>
+
+              <div class="tech-card">
+                <h4>💻 Languages</h4>
+                <p>Python, Bash, JavaScript</p>
+              </div>
+
+            </div>
+
+          </section>
+
+          <section class="certifications">
+
+            <h3 class="h3 certifications-title">
+              Certifications & Training
+            </h3>
+
+            <div class="certification-list">
+
+              <div class="certification-card">
+                <h4>DevOps & Cloud Computing</h4>
+                <p>Cyclobold School of Software Engineering</p>
+                <span>2022 – 2025</span>
+              </div>
+
+              <div class="certification-card">
+                <h4>HNG Internship</h4>
+                <p>DevOps Track</p>
+                <span>Hands-on DevOps Projects</span>
+              </div>
+
+              <div class="certification-card">
+                <h4>AWS Cloud</h4>
+                <p>Hands-on Experience with AWS Services</p>
+                <span>EC2 • IAM • VPC • S3 • Route53 • SSM</span>
+              </div>
+
+            </div>
+
+          </section>
+
+
+          <section class="architecture">
+
+            <h3 class="h3 architecture-title">
+              Architecture Highlights
+            </h3>
+
+            <div class="architecture-grid">
+
+              <div class="architecture-card">
+                <h4>☁️ AWS Production Infrastructure</h4>
+                <p>
+                  Built a production-ready AWS environment using Terraform with a custom VPC,
+                  public and private subnets, EC2, IAM roles, Systems Manager (SSM),
+                  Parameter Store, Secrets Manager and security groups.
+                </p>
+              </div>
+
+              <div class="architecture-card">
+                <h4>🚀 CI/CD Pipeline</h4>
+                <p>
+                  Automated application deployments using GitHub Actions,
+                  Docker, Docker Hub and AWS Systems Manager,
+                  enabling consistent deployments without SSH access.
+                </p>
+              </div>
+
+              <div class="architecture-card">
+                <h4>📊 Monitoring & Logging</h4>
+                <p>
+                  Implemented monitoring with Prometheus, Grafana
+                  and CloudWatch to observe infrastructure and
+                  application health.
+                </p>
+              </div>
+
+              <div class="architecture-card">
+                <h4>🔒 DevSecOps</h4>
+                <p>
+                  Integrated security scanning into CI/CD workflows
+                  and followed infrastructure security best practices
+                  throughout the deployment lifecycle.
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+
+          <ul class="project-list" id="project-list">
+
+          </ul>
+
+        </section>
+
+            </article>
+
+
+      <!-- #BOOKS -->
+      <article class="books" data-page="books">
+
+        <header>
+          <h2 class="h2 article-title">Books</h2>
+        </header>
+
+        <section class="books-section">
+
+          <div class="books-intro">
+            <h3 class="h3">DevOps & Cloud Books</h3>
+
+            <p>
+              Explore books, guides, documentation and learning resources
+              covering DevOps, Cloud Engineering, AWS, Terraform,
+              Kubernetes, CI/CD and Infrastructure as Code.
+            </p>
+          </div>
+
+          <div class="books-grid">
+
+            <div class="book-card">
+              <div class="book-cover">
+                📘
+              </div>
+
+              <div class="book-content">
+                <h3>DevOps & Cloud Engineering</h3>
+
+                <p>
+                  Practical resources for learning modern DevOps,
+                  cloud infrastructure and automation.
+                </p>
+
+                <div class="book-tags">
+                  <span>AWS</span>
+                  <span>DevOps</span>
+                  <span>Cloud</span>
+                </div>
+
+                <button type="button" class="book-btn">
+                  Open Book
+                </button>
+              </div>
+            </div>
+
+            <div class="book-card">
+              <div class="book-cover">
+                ☁️
+              </div>
+
+              <div class="book-content">
+                <h3>AWS Infrastructure Guide</h3>
+
+                <p>
+                  Learn AWS infrastructure, networking, security,
+                  EC2, IAM, SSM and cloud architecture.
+                </p>
+
+                <div class="book-tags">
+                  <span>AWS</span>
+                  <span>Terraform</span>
+                  <span>Infrastructure</span>
+                </div>
+
+                <button type="button" class="book-btn">
+                  Open Book
+                </button>
+              </div>
+            </div>
+
+            <div class="book-card">
+              <div class="book-cover">
+                🚀
+              </div>
+
+              <div class="book-content">
+                <h3>Kubernetes & CI/CD</h3>
+
+                <p>
+                  Resources covering containers, Kubernetes,
+                  deployments, pipelines and production workflows.
+                </p>
+
+                <div class="book-tags">
+                  <span>Kubernetes</span>
+                  <span>Docker</span>
+                  <span>CI/CD</span>
+                </div>
+
+                <button type="button" class="book-btn">
+                  Open Book
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+        </section>
+
+      </article>
+
+
+    </div>
+
+  </main>/main>
+
+  <!-- custom js link -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- ionicon link -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <script src="./assets/js/config.js"></script>
+  <script src="./assets/js/books.js"></script>
+  <script src="assets/js/projects.js"></script>
+
+</body>
+
+</html>
